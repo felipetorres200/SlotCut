@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Barbería & Salón - Agenda tu Cita</title>
+  <link rel="stylesheet" href="css/base-cliente.css">
+  <link rel="stylesheet" href="css/agendar.css">
+</head>
+<body>
+<div class="hero">
+  <div class="hero-badge">Barbería & Salón Premium</div>
+  <h1>Tu cita,<br><span>cuando quieras.</span></h1>
+  <p>Elige tu barbero, servicio y horario. Confirmación instantánea por WhatsApp.</p>
+  <div class="hero-stats">
+    <div class="stat"><div class="stat-num">3</div><div class="stat-label">Barberos</div></div>
+    <div class="stat"><div class="stat-num">5</div><div class="stat-label">Servicios</div></div>
+    <div class="stat"><div class="stat-num">L–S</div><div class="stat-label">8am – 6pm</div></div>
+  </div>
+</div>
+<div class="tab-bar">
+  <a class="tab-btn active" href="agendar.html">Agendar</a>
+  <a class="tab-btn" href="mis-citas.html">Mis Citas</a>
+  <a class="tab-btn" href="servicios.html">Servicios</a>
+  <a class="tab-btn" href="index.html">Cerrar sesión</a>
+</div>
+
+<main class="wrapper">
+  <div class="section-title">Agenda tu cita</div>
+  <div class="section-sub">Completa los pasos a continuación</div>
+
+  <div class="step-label"><div class="step-num">1</div><div class="step-text">Elige tu barbero</div></div>
+  <div class="barbero-grid" id="barberos-lista">
+    <a class="barbero-card" href="#perfil-juan"><div class="barbero-avatar">J</div><div class="barbero-name">Juan Rodríguez</div><div class="barbero-esp">Cortes modernos y fade</div><div class="barbero-ver">Ver perfil →</div></a>
+    <a class="barbero-card" href="#perfil-carlos"><div class="barbero-avatar">C</div><div class="barbero-name">Carlos Martínez</div><div class="barbero-esp">Afeitado clásico y barba</div><div class="barbero-ver">Ver perfil →</div></a>
+    <a class="barbero-card" href="#perfil-miguel"><div class="barbero-avatar">M</div><div class="barbero-name">Miguel Torres</div><div class="barbero-esp">Estilos urbanos y diseños</div><div class="barbero-ver">Ver perfil →</div></a>
+  </div>
+
+  <div class="step-label"><div class="step-num">2</div><div class="step-text">Selecciona el servicio</div></div>
+  <div class="servicios-grid">
+    <div class="servicio-select-card selected"><div class="srv-name">Corte Simple</div><div class="srv-price">$25.000</div><div class="srv-dur">30 min</div></div>
+    <div class="servicio-select-card"><div class="srv-name">Corte Premium</div><div class="srv-price">$40.000</div><div class="srv-dur">45 min</div></div>
+    <div class="servicio-select-card"><div class="srv-name">Afeitado Clásico</div><div class="srv-price">$15.000</div><div class="srv-dur">20 min</div></div>
+    <div class="servicio-select-card"><div class="srv-name">Corte + Afeitado</div><div class="srv-price">$50.000</div><div class="srv-dur">50 min</div></div>
+    <div class="servicio-select-card"><div class="srv-name">Arreglo de Barba</div><div class="srv-price">$20.000</div><div class="srv-dur">25 min</div></div>
+  </div>
+
+  <div class="step-label"><div class="step-num">3</div><div class="step-text">Escoge fecha y hora</div></div>
+  <div class="form-card">
+    <div class="form-row">
+      <div class="form-group"><label>Fecha *</label><input type="date" value="2026-11-23"></div>
+      <div class="form-group"><label>Horarios disponibles</label><div class="slots-grid"><div class="slot">08:00</div><div class="slot">08:30</div><div class="slot">09:00</div><div class="slot">09:30</div><div class="slot selected">10:00</div><div class="slot">10:30</div><div class="slot">11:00</div><div class="slot">11:30</div><div class="slot">12:00</div><div class="slot">14:00</div><div class="slot">14:30</div><div class="slot">15:00</div><div class="slot">15:30</div><div class="slot">16:00</div><div class="slot">16:30</div><div class="slot">17:00</div><div class="slot">17:30</div></div></div>
+    </div>
+  </div>
+
+  <div class="step-label"><div class="step-num">4</div><div class="step-text">Tus datos</div></div>
+  <div class="form-card">
+    <div class="form-row">
+      <div class="form-group"><label>Nombre completo *</label><input type="text" placeholder="Ej: Carlos López"></div>
+      <div class="form-group"><label>WhatsApp *</label><input type="tel" placeholder="573001234567"></div>
+    </div>
+    <div class="form-group"><label>Email (opcional)</label><input type="email" placeholder="tu@email.com"></div>
+    <div class="form-group"><label>Notas adicionales</label><textarea placeholder="Ej: Prefiero corte degradado, traigo foto de referencia..."></textarea></div>
+    <button class="btn-main">Confirmar Cita</button>
+  </div>
+</main>
+
+<div class="fid-widget">
+  <input type="checkbox" id="fid-toggle" class="fid-check">
+  <div class="fid-panel">
+    <div class="fid-panel-head">
+      <div><div class="fid-panel-title">Tarjeta de Fidelidad</div><div class="fid-panel-sub">10 servicios = 1 gratis</div></div>
+      <label for="fid-toggle" class="fid-close">✕</label>
+    </div>
+    <div class="fid-search"><input type="tel" placeholder="Tu WhatsApp: 573001234567" value="573001234567"><button>Ver</button></div>
+    <div class="fid-stamps"><div class="fid-stamp filled">✓</div><div class="fid-stamp filled">✓</div><div class="fid-stamp filled">✓</div><div class="fid-stamp filled">✓</div><div class="fid-stamp filled">✓</div><div class="fid-stamp filled">✓</div><div class="fid-stamp filled">✓</div><div class="fid-stamp"></div><div class="fid-stamp"></div><div class="fid-stamp"></div></div>
+    <div class="fid-status">Te faltan 3 servicios para tu premio</div>
+  </div>
+  <label for="fid-toggle" class="fid-fab" title="Tarjeta de fidelidad">★</label>
+</div>
+
+<!-- ===== Perfil emergente: Juan Rodríguez ===== -->
+<div class="modal" id="perfil-juan">
+  <a class="modal-backdrop" href="#barberos-lista" aria-label="Cerrar"></a>
+  <div class="phone">
+    <a class="phone-close" href="#barberos-lista">✕</a>
+    <div class="phone-cover"></div>
+    <div class="phone-body">
+      <div class="phone-foto"><!-- Foto de perfil: reemplaza por <img src="img/juan-perfil.jpg" alt="Juan Rodríguez"> -->J</div>
+      <div class="phone-nombre">Juan Rodríguez</div>
+      <div class="phone-esp">Cortes modernos y fade</div>
+      <p class="phone-bio">Más de 8 años dando forma a cortes modernos. Especialista en degradados limpios y diseños con máquina.</p>
+      <div class="phone-stats">
+        <div><b>8</b><span>Años</span></div>
+        <div><b>1.2k</b><span>Clientes</span></div>
+        <div><b>4.9 ★</b><span>Valoración</span></div>
+      </div>
+      <div class="phone-sec">Servicios</div>
+      <div class="m-chips"><span class="m-chip">Corte Simple</span><span class="m-chip">Corte Premium</span><span class="m-chip">Corte + Afeitado</span></div>
+      <div class="phone-sec">Mis trabajos</div>
+      <div class="m-galeria"><div class="m-foto f1"><!-- Reemplaza por: <img src="img/juan-1.jpg" alt="Trabajo 1"> -->Trabajo 1</div><div class="m-foto f2"><!-- Reemplaza por: <img src="img/juan-2.jpg" alt="Trabajo 2"> -->Trabajo 2</div><div class="m-foto f3"><!-- Reemplaza por: <img src="img/juan-3.jpg" alt="Trabajo 3"> -->Trabajo 3</div><div class="m-foto f4"><!-- Reemplaza por: <img src="img/juan-4.jpg" alt="Trabajo 4"> -->Trabajo 4</div></div>
+      <div class="phone-sec">Videos</div>
+      <div class="m-videos"><div class="m-video"><!-- Reemplaza por: <video src="video/juan-1.mp4" controls></video> --><span class="m-play">▶</span></div><div class="m-video"><!-- Reemplaza por: <video src="video/juan-2.mp4" controls></video> --><span class="m-play">▶</span></div></div>
+      <a class="phone-cta" href="#barberos-lista">Agendar con Juan</a>
+    </div>
+  </div>
+</div>
+
+<!-- ===== Perfil emergente: Carlos Martínez ===== -->
+<div class="modal" id="perfil-carlos">
+  <a class="modal-backdrop" href="#barberos-lista" aria-label="Cerrar"></a>
+  <div class="phone">
+    <a class="phone-close" href="#barberos-lista">✕</a>
+    <div class="phone-cover"></div>
+    <div class="phone-body">
+      <div class="phone-foto"><!-- Foto de perfil: reemplaza por <img src="img/carlos-perfil.jpg" alt="Carlos Martínez"> -->C</div>
+      <div class="phone-nombre">Carlos Martínez</div>
+      <div class="phone-esp">Afeitado clásico y barba</div>
+      <p class="phone-bio">Barbero de la vieja escuela: navaja, toalla caliente y perfilado de barba con detalle.</p>
+      <div class="phone-stats">
+        <div><b>12</b><span>Años</span></div>
+        <div><b>1.8k</b><span>Clientes</span></div>
+        <div><b>4.9 ★</b><span>Valoración</span></div>
+      </div>
+      <div class="phone-sec">Servicios</div>
+      <div class="m-chips"><span class="m-chip">Afeitado Clásico</span><span class="m-chip">Arreglo de Barba</span><span class="m-chip">Corte + Afeitado</span></div>
+      <div class="phone-sec">Mis trabajos</div>
+      <div class="m-galeria"><div class="m-foto f1"><!-- Reemplaza por: <img src="img/carlos-1.jpg" alt="Trabajo 1"> -->Trabajo 1</div><div class="m-foto f2"><!-- Reemplaza por: <img src="img/carlos-2.jpg" alt="Trabajo 2"> -->Trabajo 2</div><div class="m-foto f3"><!-- Reemplaza por: <img src="img/carlos-3.jpg" alt="Trabajo 3"> -->Trabajo 3</div><div class="m-foto f4"><!-- Reemplaza por: <img src="img/carlos-4.jpg" alt="Trabajo 4"> -->Trabajo 4</div></div>
+      <div class="phone-sec">Videos</div>
+      <div class="m-videos"><div class="m-video"><!-- Reemplaza por: <video src="video/carlos-1.mp4" controls></video> --><span class="m-play">▶</span></div><div class="m-video"><!-- Reemplaza por: <video src="video/carlos-2.mp4" controls></video> --><span class="m-play">▶</span></div></div>
+      <a class="phone-cta" href="#barberos-lista">Agendar con Carlos</a>
+    </div>
+  </div>
+</div>
+
+<!-- ===== Perfil emergente: Miguel Torres ===== -->
+<div class="modal" id="perfil-miguel">
+  <a class="modal-backdrop" href="#barberos-lista" aria-label="Cerrar"></a>
+  <div class="phone">
+    <a class="phone-close" href="#barberos-lista">✕</a>
+    <div class="phone-cover"></div>
+    <div class="phone-body">
+      <div class="phone-foto"><!-- Foto de perfil: reemplaza por <img src="img/miguel-perfil.jpg" alt="Miguel Torres"> -->M</div>
+      <div class="phone-nombre">Miguel Torres</div>
+      <div class="phone-esp">Estilos urbanos y diseños</div>
+      <p class="phone-bio">Estilos urbanos, diseños y líneas con precisión. Crea looks nuevos a partir de tu idea.</p>
+      <div class="phone-stats">
+        <div><b>5</b><span>Años</span></div>
+        <div><b>900</b><span>Clientes</span></div>
+        <div><b>4.8 ★</b><span>Valoración</span></div>
+      </div>
+      <div class="phone-sec">Servicios</div>
+      <div class="m-chips"><span class="m-chip">Corte Simple</span><span class="m-chip">Corte Premium</span><span class="m-chip">Arreglo de Barba</span></div>
+      <div class="phone-sec">Mis trabajos</div>
+      <div class="m-galeria"><div class="m-foto f1"><!-- Reemplaza por: <img src="img/miguel-1.jpg" alt="Trabajo 1"> -->Trabajo 1</div><div class="m-foto f2"><!-- Reemplaza por: <img src="img/miguel-2.jpg" alt="Trabajo 2"> -->Trabajo 2</div><div class="m-foto f3"><!-- Reemplaza por: <img src="img/miguel-3.jpg" alt="Trabajo 3"> -->Trabajo 3</div><div class="m-foto f4"><!-- Reemplaza por: <img src="img/miguel-4.jpg" alt="Trabajo 4"> -->Trabajo 4</div></div>
+      <div class="phone-sec">Videos</div>
+      <div class="m-videos"><div class="m-video"><!-- Reemplaza por: <video src="video/miguel-1.mp4" controls></video> --><span class="m-play">▶</span></div><div class="m-video"><!-- Reemplaza por: <video src="video/miguel-2.mp4" controls></video> --><span class="m-play">▶</span></div></div>
+      <a class="phone-cta" href="#barberos-lista">Agendar con Miguel</a>
+    </div>
+  </div>
+</div>
+</body>
+</html>

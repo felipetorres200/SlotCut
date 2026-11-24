@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Barberos — Admin Barbería</title>
+  <link rel="stylesheet" href="../css/admin/base-admin.css">
+  <link rel="stylesheet" href="../css/admin/barberos.css">
+</head>
+<body>
+
+<input type="checkbox" id="menu-toggle" class="menu-check">
+<label for="menu-toggle" class="sidebar-overlay"></label>
+
+<aside class="sidebar">
+  <div class="sidebar-brand"><div class="brand-name">Barbería</div><div class="brand-sub">Panel Administrativo</div></div>
+
+  <nav class="nav-group">
+    <div class="nav-group-label">General</div>
+        <a class="nav-item" href="dashboard.html">Dashboard</a>
+    <a class="nav-item" href="citas.html">Citas</a>
+    <a class="nav-item" href="clientes.html">Clientes</a>
+    <a class="nav-item" href="fidelidad.html">★ Fidelidad</a>
+    <a class="nav-item" href="mi-perfil.html">Mi perfil</a>
+  </nav>
+  <nav class="nav-group">
+    <div class="nav-group-label">Configuración</div>
+        <a class="nav-item active" href="barberos.html">Barberos</a>
+    <a class="nav-item" href="servicios.html">Servicios</a>
+    <a class="nav-item" href="horarios.html">Horarios</a>
+    <a class="nav-item" href="usuarios.html">Usuarios</a>
+  </nav>
+  <div class="sidebar-footer">
+    <a href="../agendar.html" class="client-link">Ver App de Clientes</a>
+    <a href="../index.html" class="client-link ghost">Cerrar sesión</a>
+  </div>
+</aside>
+
+<main class="main">
+  <div class="topbar">
+    <div class="topbar-left">
+      <label for="menu-toggle" class="hamburger" aria-label="Abrir menú"><span></span><span></span><span></span></label>
+      <div class="topbar-title">Barberos</div>
+    </div>
+    <div class="user-chip"><div class="user-avatar">A</div><div><div class="user-nombre">Administrador</div><div class="user-rol">Admin</div></div></div>
+  </div>
+
+  <div class="content">
+    <div class="card"><div class="card-title">Agregar barbero</div>
+      <div class="form-row"><div class="form-group"><label>Nombre *</label><input placeholder="Juan Rodríguez"></div><div class="form-group"><label>WhatsApp *</label><input placeholder="573001234567"></div></div>
+      <div class="form-group"><label>Especialidad</label><input placeholder="Cortes modernos, fade, barba..."></div>
+      <button class="btn btn-gold">Agregar barbero</button>
+    </div>
+    <div class="card"><div class="card-title">Barberos registrados</div>
+<div class="table-wrap"><table>
+<thead><tr><th>Nombre</th><th>WhatsApp</th><th>Especialidad</th><th>Estado</th><th>Acciones</th></tr></thead>
+<tbody>
+<tr><td><b class="barbero-nombre">Juan Rodríguez</b></td><td>573001234567</td><td>Cortes modernos y fade</td><td><span class="badge badge-activo">activo</span></td><td><div class="actions"><button class="btn btn-danger btn-sm">Eliminar</button></div></td></tr>
+<tr><td><b class="barbero-nombre">Carlos Martínez</b></td><td>573009876543</td><td>Afeitado clásico y barba</td><td><span class="badge badge-activo">activo</span></td><td><div class="actions"><button class="btn btn-danger btn-sm">Eliminar</button></div></td></tr>
+<tr><td><b class="barbero-nombre">Miguel Torres</b></td><td>573005555555</td><td>Estilos urbanos y diseños</td><td><span class="badge badge-activo">activo</span></td><td><div class="actions"><button class="btn btn-danger btn-sm">Eliminar</button></div></td></tr>
+</tbody></table></div>
+    </div>
+  </div>
+</main>
+</body>
+</html>

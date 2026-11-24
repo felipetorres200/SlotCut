@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Horarios — Admin Barbería</title>
+  <link rel="stylesheet" href="../css/admin/base-admin.css">
+  <link rel="stylesheet" href="../css/admin/horarios.css">
+</head>
+<body>
+
+<input type="checkbox" id="menu-toggle" class="menu-check">
+<label for="menu-toggle" class="sidebar-overlay"></label>
+
+<aside class="sidebar">
+  <div class="sidebar-brand"><div class="brand-name">Barbería</div><div class="brand-sub">Panel Administrativo</div></div>
+
+  <nav class="nav-group">
+    <div class="nav-group-label">General</div>
+        <a class="nav-item" href="dashboard.html">Dashboard</a>
+    <a class="nav-item" href="citas.html">Citas</a>
+    <a class="nav-item" href="clientes.html">Clientes</a>
+    <a class="nav-item" href="fidelidad.html">★ Fidelidad</a>
+    <a class="nav-item" href="mi-perfil.html">Mi perfil</a>
+  </nav>
+  <nav class="nav-group">
+    <div class="nav-group-label">Configuración</div>
+        <a class="nav-item" href="barberos.html">Barberos</a>
+    <a class="nav-item" href="servicios.html">Servicios</a>
+    <a class="nav-item active" href="horarios.html">Horarios</a>
+    <a class="nav-item" href="usuarios.html">Usuarios</a>
+  </nav>
+  <div class="sidebar-footer">
+    <a href="../agendar.html" class="client-link">Ver App de Clientes</a>
+    <a href="../index.html" class="client-link ghost">Cerrar sesión</a>
+  </div>
+</aside>
+
+<main class="main">
+  <div class="topbar">
+    <div class="topbar-left">
+      <label for="menu-toggle" class="hamburger" aria-label="Abrir menú"><span></span><span></span><span></span></label>
+      <div class="topbar-title">Horarios</div>
+    </div>
+    <div class="user-chip"><div class="user-avatar">A</div><div><div class="user-nombre">Administrador</div><div class="user-rol">Admin</div></div></div>
+  </div>
+
+  <div class="content">
+    <div class="card"><div class="card-title">Agregar horario</div>
+      <div class="form-row">
+        <div class="form-group"><label>Barbero *</label><select><option>Juan Rodríguez</option><option>Carlos Martínez</option><option>Miguel Torres</option></select></div>
+        <div class="form-group"><label>Día de la semana *</label><select><option>Lunes</option><option>Martes</option><option>Miércoles</option><option>Jueves</option><option>Viernes</option><option>Sábado</option></select></div>
+      </div>
+      <div class="form-row"><div class="form-group"><label>Hora inicio</label><input type="time" value="08:00"></div><div class="form-group"><label>Hora fin</label><input type="time" value="18:00"></div></div>
+      <div class="form-group field-narrow"><label>Duración de cada cita (min)</label><input type="number" value="30"></div>
+      <button class="btn btn-gold">Guardar horario</button>
+    </div>
+    <div class="card"><div class="card-title">Horarios registrados</div>
+<div class="table-wrap"><table>
+<thead><tr><th>Barbero</th><th>Día</th><th>Inicio</th><th>Fin</th><th>Slots</th><th>Acciones</th></tr></thead>
+<tbody>
+<tr><td><b class="horario-barbero">Juan Rodríguez</b></td><td>Lunes</td><td>08:00</td><td>18:00</td><td>30 min</td><td><button class="btn btn-danger btn-sm">Eliminar</button></td></tr>
+<tr><td><b class="horario-barbero">Juan Rodríguez</b></td><td>Martes</td><td>08:00</td><td>18:00</td><td>30 min</td><td><button class="btn btn-danger btn-sm">Eliminar</button></td></tr>
+<tr><td><b class="horario-barbero">Juan Rodríguez</b></td><td>Miércoles</td><td>08:00</td><td>18:00</td><td>30 min</td><td><button class="btn btn-danger btn-sm">Eliminar</button></td></tr>
+<tr><td><b class="horario-barbero">Juan Rodríguez</b></td><td>Jueves</td><td>08:00</td><td>18:00</td><td>30 min</td><td><button class="btn btn-danger btn-sm">Eliminar</button></td></tr>
+<tr><td><b class="horario-barbero">Juan Rodríguez</b></td><td>Viernes</td><td>08:00</td><td>18:00</td><td>30 min</td><td><button class="btn btn-danger btn-sm">Eliminar</button></td></tr>
+<tr><td><b class="horario-barbero">Juan Rodríguez</b></td><td>Sábado</td><td>08:00</td><td>14:00</td><td>30 min</td><td><button class="btn btn-danger btn-sm">Eliminar</button></td></tr>
+<tr><td><b class="horario-barbero">Carlos Martínez</b></td><td>Lunes</td><td>08:00</td><td>18:00</td><td>30 min</td><td><button class="btn btn-danger btn-sm">Eliminar</button></td></tr>
+<tr><td><b class="horario-barbero">Carlos Martínez</b></td><td>Martes</td><td>08:00</td><td>18:00</td><td>30 min</td><td><button class="btn btn-danger btn-sm">Eliminar</button></td></tr>
+<tr><td><b class="horario-barbero">Carlos Martínez</b></td><td>Miércoles</td><td>08:00</td><td>18:00</td><td>30 min</td><td><button class="btn btn-danger btn-sm">Eliminar</button></td></tr>
+<tr><td><b class="horario-barbero">Carlos Martínez</b></td><td>Jueves</td><td>08:00</td><td>18:00</td><td>30 min</td><td><button class="btn btn-danger btn-sm">Eliminar</button></td></tr>
+<tr><td><b class="horario-barbero">Carlos Martínez</b></td><td>Viernes</td><td>08:00</td><td>18:00</td><td>30 min</td><td><button class="btn btn-danger btn-sm">Eliminar</button></td></tr>
+<tr><td><b class="horario-barbero">Carlos Martínez</b></td><td>Sábado</td><td>08:00</td><td>14:00</td><td>30 min</td><td><button class="btn btn-danger btn-sm">Eliminar</button></td></tr>
+<tr><td><b class="horario-barbero">Miguel Torres</b></td><td>Lunes</td><td>08:00</td><td>18:00</td><td>30 min</td><td><button class="btn btn-danger btn-sm">Eliminar</button></td></tr>
+<tr><td><b class="horario-barbero">Miguel Torres</b></td><td>Martes</td><td>08:00</td><td>18:00</td><td>30 min</td><td><button class="btn btn-danger btn-sm">Eliminar</button></td></tr>
+<tr><td><b class="horario-barbero">Miguel Torres</b></td><td>Miércoles</td><td>08:00</td><td>18:00</td><td>30 min</td><td><button class="btn btn-danger btn-sm">Eliminar</button></td></tr>
+<tr><td><b class="horario-barbero">Miguel Torres</b></td><td>Jueves</td><td>08:00</td><td>18:00</td><td>30 min</td><td><button class="btn btn-danger btn-sm">Eliminar</button></td></tr>
+<tr><td><b class="horario-barbero">Miguel Torres</b></td><td>Viernes</td><td>08:00</td><td>18:00</td><td>30 min</td><td><button class="btn btn-danger btn-sm">Eliminar</button></td></tr>
+<tr><td><b class="horario-barbero">Miguel Torres</b></td><td>Sábado</td><td>08:00</td><td>14:00</td><td>30 min</td><td><button class="btn btn-danger btn-sm">Eliminar</button></td></tr>
+</tbody></table></div>
+    </div>
+  </div>
+</main>
+</body>
+</html>

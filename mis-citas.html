@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mis Citas - Barbería</title>
+  <link rel="stylesheet" href="css/base-cliente.css">
+  <link rel="stylesheet" href="css/mis-citas.css">
+</head>
+<body>
+
+<div class="tab-bar">
+  <a class="tab-btn" href="agendar.html">Agendar</a>
+  <a class="tab-btn active" href="mis-citas.html">Mis Citas</a>
+  <a class="tab-btn" href="servicios.html">Servicios</a>
+  <a class="tab-btn" href="index.html">Cerrar sesión</a>
+</div>
+
+<main class="wrapper">
+  <div class="section-title">Mis Citas</div>
+  <div class="section-sub">Ingresa tu número de WhatsApp para ver tu historial</div>
+  <div class="search-bar"><input type="tel" placeholder="573001234567" value="573001234567"><button class="btn-sec">Buscar</button></div>
+  <div>
+    <div class="cita-card">
+      <div class="cita-date-block"><div class="cita-day">23</div><div class="cita-month">NOV</div></div>
+      <div class="cita-info"><div class="cita-barber">Juan Rodríguez</div><div class="cita-details">10:00 · Corte Premium</div><div class="cita-details" style="margin-top:4px">Corte degradado</div><div style="margin-top:8px"><span class="badge badge-confirmada">confirmada</span></div></div>
+      <button class="btn-cancel-cita">Cancelar</button>
+    </div>
+    <div class="cita-card">
+      <div class="cita-date-block"><div class="cita-day">15</div><div class="cita-month">NOV</div></div>
+      <div class="cita-info"><div class="cita-barber">Carlos Martínez</div><div class="cita-details">09:30 · Corte + Afeitado</div><div style="margin-top:8px"><span class="badge badge-completada">completada</span></div></div>
+      
+    </div>
+    <div class="cita-card">
+      <div class="cita-date-block"><div class="cita-day">2</div><div class="cita-month">NOV</div></div>
+      <div class="cita-info"><div class="cita-barber">Miguel Torres</div><div class="cita-details">16:00 · Arreglo de Barba</div><div style="margin-top:8px"><span class="badge badge-cancelada">cancelada</span></div></div>
+      
+    </div>
+  </div>
+</main>
+
+<div class="fid-widget">
+  <input type="checkbox" id="fid-toggle" class="fid-check">
+  <div class="fid-panel">
+    <div class="fid-panel-head">
+      <div><div class="fid-panel-title">Tarjeta de Fidelidad</div><div class="fid-panel-sub">10 servicios = 1 gratis</div></div>
+      <label for="fid-toggle" class="fid-close">✕</label>
+    </div>
+    <div class="fid-search"><input type="tel" placeholder="Tu WhatsApp: 573001234567" value="573001234567"><button>Ver</button></div>
+    <div class="fid-stamps"><div class="fid-stamp filled">✓</div><div class="fid-stamp filled">✓</div><div class="fid-stamp filled">✓</div><div class="fid-stamp filled">✓</div><div class="fid-stamp filled">✓</div><div class="fid-stamp filled">✓</div><div class="fid-stamp filled">✓</div><div class="fid-stamp"></div><div class="fid-stamp"></div><div class="fid-stamp"></div></div>
+    <div class="fid-status">Te faltan 3 servicios para tu premio</div>
+  </div>
+  <label for="fid-toggle" class="fid-fab" title="Tarjeta de fidelidad">★</label>
+</div>
+</body>
+</html>

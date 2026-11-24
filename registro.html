@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Crear cuenta — Barbería</title>
+  <link rel="stylesheet" href="css/login.css">
+</head>
+<body>
+<div class="box">
+  <div class="brand"><div class="brand-name">Barbería</div><div class="brand-sub">Crea tu cuenta para continuar</div></div>
+  <div class="switch">
+    <a href="index.html">Iniciar sesión</a>
+    <a href="registro.html" class="active">Crear cuenta</a>
+  </div>
+  <form onsubmit="return false">
+    <input type="radio" name="rol" id="rol-cliente" class="rol-radio" checked>
+    <input type="radio" name="rol" id="rol-barbero" class="rol-radio">
+    <input type="radio" name="rol" id="rol-admin" class="rol-radio">
+    <div class="roles">
+      <label for="rol-cliente">Cliente</label>
+      <label for="rol-barbero">Barbero</label>
+      <label for="rol-admin">Admin</label>
+    </div>
+    <div class="form-group"><label>Nombre completo</label><input type="text" required></div>
+    <div class="form-group"><label>Email</label><input type="email" required></div>
+    <div class="form-group"><label>Teléfono</label><input type="tel" placeholder="573001234567" required></div>
+    <div class="form-group"><label>Contraseña</label><input type="password" required></div>
+    <a class="btn-submit btn-cliente" href="index.html">Registrarme como cliente</a>
+    <a class="btn-submit btn-barbero" href="index.html">Registrarme como barbero</a>
+    <a class="btn-submit btn-admin" href="index.html">Registrarme como admin</a>
+  </form>
+</div>
+</body>
+</html>

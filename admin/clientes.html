@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Clientes — Admin Barbería</title>
+  <link rel="stylesheet" href="../css/admin/base-admin.css">
+  <link rel="stylesheet" href="../css/admin/clientes.css">
+</head>
+<body>
+
+<input type="checkbox" id="menu-toggle" class="menu-check">
+<label for="menu-toggle" class="sidebar-overlay"></label>
+
+<aside class="sidebar">
+  <div class="sidebar-brand"><div class="brand-name">Barbería</div><div class="brand-sub">Panel Administrativo</div></div>
+
+  <nav class="nav-group">
+    <div class="nav-group-label">General</div>
+        <a class="nav-item" href="dashboard.html">Dashboard</a>
+    <a class="nav-item" href="citas.html">Citas</a>
+    <a class="nav-item active" href="clientes.html">Clientes</a>
+    <a class="nav-item" href="fidelidad.html">★ Fidelidad</a>
+    <a class="nav-item" href="mi-perfil.html">Mi perfil</a>
+  </nav>
+  <nav class="nav-group">
+    <div class="nav-group-label">Configuración</div>
+        <a class="nav-item" href="barberos.html">Barberos</a>
+    <a class="nav-item" href="servicios.html">Servicios</a>
+    <a class="nav-item" href="horarios.html">Horarios</a>
+    <a class="nav-item" href="usuarios.html">Usuarios</a>
+  </nav>
+  <div class="sidebar-footer">
+    <a href="../agendar.html" class="client-link">Ver App de Clientes</a>
+    <a href="../index.html" class="client-link ghost">Cerrar sesión</a>
+  </div>
+</aside>
+
+<main class="main">
+  <div class="topbar">
+    <div class="topbar-left">
+      <label for="menu-toggle" class="hamburger" aria-label="Abrir menú"><span></span><span></span><span></span></label>
+      <div class="topbar-title">Clientes</div>
+    </div>
+    <div class="user-chip"><div class="user-avatar">A</div><div><div class="user-nombre">Administrador</div><div class="user-rol">Admin</div></div></div>
+  </div>
+
+  <div class="content">
+    <div class="card"><div class="card-title">Clientes</div>
+<div class="table-wrap"><table>
+<thead><tr><th>Nombre</th><th>WhatsApp</th><th>Email</th><th>Total citas</th><th>Última cita</th><th>Acciones</th></tr></thead>
+<tbody>
+<tr><td><b class="cliente-nombre">Carlos López</b></td><td>573001234567</td><td>carlos@email.com</td><td><span class="total-citas">8</span></td><td>2026-11-23</td><td><a href="#" class="btn btn-outline btn-sm">WhatsApp</a></td></tr>
+<tr><td><b class="cliente-nombre">Andrés Gómez</b></td><td>573002223344</td><td>—</td><td><span class="total-citas">3</span></td><td>2026-11-23</td><td><a href="#" class="btn btn-outline btn-sm">WhatsApp</a></td></tr>
+<tr><td><b class="cliente-nombre">Luis Pérez</b></td><td>573004445566</td><td>luis@email.com</td><td><span class="total-citas">12</span></td><td>2026-11-20</td><td><a href="#" class="btn btn-outline btn-sm">WhatsApp</a></td></tr>
+</tbody></table></div>
+    </div>
+  </div>
+</main>
+</body>
+</html>

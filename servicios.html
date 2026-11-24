@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Servicios - Barbería</title>
+  <link rel="stylesheet" href="css/base-cliente.css">
+  <link rel="stylesheet" href="css/servicios.css">
+</head>
+<body>
+
+<div class="tab-bar">
+  <a class="tab-btn" href="agendar.html">Agendar</a>
+  <a class="tab-btn" href="mis-citas.html">Mis Citas</a>
+  <a class="tab-btn active" href="servicios.html">Servicios</a>
+  <a class="tab-btn" href="index.html">Cerrar sesión</a>
+</div>
+
+<main class="wrapper">
+  <div class="section-title">Nuestros Servicios</div>
+  <div class="section-sub">Precios y tiempos estimados</div>
+  <div class="srv-grid">
+    <div class="srv-card"><div class="srv-card-icon">C</div><div class="srv-card-name">Corte Simple</div><div class="srv-card-desc">Corte clásico con tijera o máquina</div><div class="srv-card-price">$25.000</div><div class="srv-card-dur">30 minutos</div></div>
+    <div class="srv-card"><div class="srv-card-icon">C</div><div class="srv-card-name">Corte Premium</div><div class="srv-card-desc">Corte + styling profesional</div><div class="srv-card-price">$40.000</div><div class="srv-card-dur">45 minutos</div></div>
+    <div class="srv-card"><div class="srv-card-icon">A</div><div class="srv-card-name">Afeitado Clásico</div><div class="srv-card-desc">Afeitado con navaja y toalla caliente</div><div class="srv-card-price">$15.000</div><div class="srv-card-dur">20 minutos</div></div>
+    <div class="srv-card"><div class="srv-card-icon">C</div><div class="srv-card-name">Corte + Afeitado</div><div class="srv-card-desc">Combo completo barbería</div><div class="srv-card-price">$50.000</div><div class="srv-card-dur">50 minutos</div></div>
+    <div class="srv-card"><div class="srv-card-icon">A</div><div class="srv-card-name">Arreglo de Barba</div><div class="srv-card-desc">Perfilado y arreglo de barba</div><div class="srv-card-price">$20.000</div><div class="srv-card-dur">25 minutos</div></div>
+  </div>
+</main>
+
+<div class="fid-widget">
+  <input type="checkbox" id="fid-toggle" class="fid-check">
+  <div class="fid-panel">
+    <div class="fid-panel-head">
+      <div><div class="fid-panel-title">Tarjeta de Fidelidad</div><div class="fid-panel-sub">10 servicios = 1 gratis</div></div>
+      <label for="fid-toggle" class="fid-close">✕</label>
+    </div>
+    <div class="fid-search"><input type="tel" placeholder="Tu WhatsApp: 573001234567" value="573001234567"><button>Ver</button></div>
+    <div class="fid-stamps"><div class="fid-stamp filled">✓</div><div class="fid-stamp filled">✓</div><div class="fid-stamp filled">✓</div><div class="fid-stamp filled">✓</div><div class="fid-stamp filled">✓</div><div class="fid-stamp filled">✓</div><div class="fid-stamp filled">✓</div><div class="fid-stamp"></div><div class="fid-stamp"></div><div class="fid-stamp"></div></div>
+    <div class="fid-status">Te faltan 3 servicios para tu premio</div>
+  </div>
+  <label for="fid-toggle" class="fid-fab" title="Tarjeta de fidelidad">★</label>
+</div>
+</body>
+</html>

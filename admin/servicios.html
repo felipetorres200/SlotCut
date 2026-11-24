@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Servicios — Admin Barbería</title>
+  <link rel="stylesheet" href="../css/admin/base-admin.css">
+  <link rel="stylesheet" href="../css/admin/servicios.css">
+</head>
+<body>
+
+<input type="checkbox" id="menu-toggle" class="menu-check">
+<label for="menu-toggle" class="sidebar-overlay"></label>
+
+<aside class="sidebar">
+  <div class="sidebar-brand"><div class="brand-name">Barbería</div><div class="brand-sub">Panel Administrativo</div></div>
+
+  <nav class="nav-group">
+    <div class="nav-group-label">General</div>
+        <a class="nav-item" href="dashboard.html">Dashboard</a>
+    <a class="nav-item" href="citas.html">Citas</a>
+    <a class="nav-item" href="clientes.html">Clientes</a>
+    <a class="nav-item" href="fidelidad.html">★ Fidelidad</a>
+    <a class="nav-item" href="mi-perfil.html">Mi perfil</a>
+  </nav>
+  <nav class="nav-group">
+    <div class="nav-group-label">Configuración</div>
+        <a class="nav-item" href="barberos.html">Barberos</a>
+    <a class="nav-item active" href="servicios.html">Servicios</a>
+    <a class="nav-item" href="horarios.html">Horarios</a>
+    <a class="nav-item" href="usuarios.html">Usuarios</a>
+  </nav>
+  <div class="sidebar-footer">
+    <a href="../agendar.html" class="client-link">Ver App de Clientes</a>
+    <a href="../index.html" class="client-link ghost">Cerrar sesión</a>
+  </div>
+</aside>
+
+<main class="main">
+  <div class="topbar">
+    <div class="topbar-left">
+      <label for="menu-toggle" class="hamburger" aria-label="Abrir menú"><span></span><span></span><span></span></label>
+      <div class="topbar-title">Servicios</div>
+    </div>
+    <div class="user-chip"><div class="user-avatar">A</div><div><div class="user-nombre">Administrador</div><div class="user-rol">Admin</div></div></div>
+  </div>
+
+  <div class="content">
+    <div class="card"><div class="card-title">Agregar servicio</div>
+      <div class="form-row"><div class="form-group"><label>Nombre *</label><input placeholder="Corte Degradado"></div><div class="form-group"><label>Precio (COP) *</label><input type="number" placeholder="30000"></div></div>
+      <div class="form-row"><div class="form-group"><label>Duración (min)</label><input type="number" value="30"></div><div class="form-group"><label>Descripción</label><input placeholder="Descripción breve..."></div></div>
+      <button class="btn btn-gold">Agregar servicio</button>
+    </div>
+    <div class="card"><div class="card-title">Servicios registrados</div>
+<div class="table-wrap"><table>
+<thead><tr><th>Nombre</th><th>Precio</th><th>Duración</th><th>Descripción</th><th>Acciones</th></tr></thead>
+<tbody>
+<tr><td><b class="servicio-nombre">Corte Simple</b></td><td><span class="precio">$25.000</span></td><td>30 min</td><td>Corte clásico con tijera o máquina</td><td><button class="btn btn-danger btn-sm">Eliminar</button></td></tr>
+<tr><td><b class="servicio-nombre">Corte Premium</b></td><td><span class="precio">$40.000</span></td><td>45 min</td><td>Corte + styling profesional</td><td><button class="btn btn-danger btn-sm">Eliminar</button></td></tr>
+<tr><td><b class="servicio-nombre">Afeitado Clásico</b></td><td><span class="precio">$15.000</span></td><td>20 min</td><td>Afeitado con navaja y toalla caliente</td><td><button class="btn btn-danger btn-sm">Eliminar</button></td></tr>
+<tr><td><b class="servicio-nombre">Corte + Afeitado</b></td><td><span class="precio">$50.000</span></td><td>50 min</td><td>Combo completo barbería</td><td><button class="btn btn-danger btn-sm">Eliminar</button></td></tr>
+<tr><td><b class="servicio-nombre">Arreglo de Barba</b></td><td><span class="precio">$20.000</span></td><td>25 min</td><td>Perfilado y arreglo de barba</td><td><button class="btn btn-danger btn-sm">Eliminar</button></td></tr>
+</tbody></table></div>
+    </div>
+  </div>
+</main>
+</body>
+</html>

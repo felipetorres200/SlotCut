@@ -1,0 +1,5 @@
+/* Pantalla: Citas */
+.filter-bar { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 18px; }
+.filter-bar input, .filter-bar select { width: auto; flex: 1; min-width: 160px; }
+.link-wa { color: var(--gold); text-decoration: none; }
+.id-cita { color: rgba(255,255,255,0.3); }

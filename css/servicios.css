@@ -1,0 +1,9 @@
+/* Pantalla: Servicios (servicios.html) */
+.srv-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 18px; }
+.srv-card { background: var(--charcoal); border: 1px solid rgba(255,255,255,0.08); border-radius: 14px; padding: 28px 22px; position: relative; overflow: hidden; }
+.srv-card::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 3px; background: linear-gradient(90deg, var(--gold), var(--gold-light)); }
+.srv-card-icon { font-size: 2rem; margin-bottom: 14px; color: var(--gold); font-family: 'Playfair Display', serif; }
+.srv-card-name { color: var(--white); font-weight: 700; font-size: 1.05rem; margin-bottom: 6px; }
+.srv-card-desc { color: rgba(255,255,255,0.45); font-size: 0.85rem; margin-bottom: 16px; line-height: 1.5; }
+.srv-card-price { color: var(--gold); font-family: 'Playfair Display', serif; font-size: 1.5rem; font-weight: 700; }
+.srv-card-dur { color: rgba(255,255,255,0.35); font-size: 0.8rem; }

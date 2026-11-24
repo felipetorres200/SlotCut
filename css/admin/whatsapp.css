@@ -1,0 +1,19 @@
+/* Pantalla: Simulador WhatsApp */
+.wa-container { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; }
+@media (max-width: 800px) { .wa-container { grid-template-columns: 1fr; } }
+.wa-phone { background: #0a1628; border-radius: 20px; overflow: hidden; border: 2px solid rgba(255,255,255,0.06); max-height: 520px; display: flex; flex-direction: column; }
+.wa-header { background: #1f2c34; padding: 14px 16px; display: flex; align-items: center; gap: 12px; }
+.wa-avatar { width: 38px; height: 38px; border-radius: 50%; background: linear-gradient(135deg, #25d366, #128c7e); display: flex; align-items: center; justify-content: center; font-size: 1.1rem; }
+.wa-contact-name { color: #fff; font-weight: 600; font-size: 0.95rem; }
+.wa-status { color: rgba(255,255,255,0.4); font-size: 0.75rem; }
+.wa-messages { flex: 1; overflow-y: auto; min-height: 220px; padding: 14px; display: flex; flex-direction: column; gap: 10px; background: #0b1a27; }
+.msg { max-width: 78%; padding: 8px 12px; border-radius: 10px; font-size: 0.85rem; line-height: 1.5; white-space: pre-wrap; word-break: break-word; }
+.msg-in { background: #1f2c34; color: #e9edef; align-self: flex-start; border-bottom-left-radius: 4px; }
+.msg-out { background: #005c4b; color: #e9edef; align-self: flex-end; border-bottom-right-radius: 4px; }
+.msg-time { font-size: 0.68rem; color: rgba(255,255,255,0.35); margin-top: 4px; text-align: right; }
+.wa-input-bar { background: #1f2c34; padding: 10px 14px; display: flex; gap: 8px; align-items: flex-end; }
+.wa-input-bar textarea { flex: 1; background: #2a3942; border: none; border-radius: 10px; padding: 10px 14px; color: #fff; font-size: 0.9rem; min-height: 40px; max-height: 100px; resize: none; }
+.wa-send { width: 42px; height: 42px; background: #00a884; border: none; border-radius: 50%; color: #fff; font-size: 1.1rem; cursor: pointer; flex-shrink: 0; display: flex; align-items: center; justify-content: center; transition: background 0.2s; }
+.wa-send:hover { background: #25d366; }
+.quick-btns { display: flex; flex-wrap: wrap; gap: 8px; }
+.log-box { max-height: 300px; overflow-y: auto; }
