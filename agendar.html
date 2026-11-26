@@ -9,7 +9,7 @@
 </head>
 <body>
 <div class="hero">
-  <div class="hero-badge">Barbería & Salón Premium</div>
+  <img src="img/slotcut-logo.png" alt="SlotCut — Agenda automática" class="hero-logo">
   <h1>Tu cita,<br><span>cuando quieras.</span></h1>
   <p>Elige tu barbero, servicio y horario. Confirmación instantánea por WhatsApp.</p>
   <div class="hero-stats">
@@ -23,6 +23,7 @@
   <a class="tab-btn" href="mis-citas.html">Mis Citas</a>
   <a class="tab-btn" href="servicios.html">Servicios</a>
   <a class="tab-btn" href="index.html">Cerrar sesión</a>
+  <img src="img/slotcut-logo.png" alt="SlotCut" class="tab-logo">
 </div>
 
 <main class="wrapper">
@@ -159,5 +160,10 @@
     </div>
   </div>
 </div>
+<script>
+  const alBajar = () => document.body.classList.toggle('scrolled', window.scrollY > 200);
+  window.addEventListener('scroll', alBajar, { passive: true });
+  alBajar();
+</script>
 </body>
 </html>

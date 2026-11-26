@@ -30,3 +30,6 @@ input:focus { outline:none; border-color:var(--gold); }
 .btn-barbero, .btn-admin { display: none; }
 #rol-barbero:checked ~ .btn-cliente, #rol-admin:checked ~ .btn-cliente { display: none; }
 #rol-barbero:checked ~ .btn-barbero, #rol-admin:checked ~ .btn-admin { display: block; }
+
+.page-wrap { display: flex; flex-direction: column; align-items: center; width: 100%; }
+.logo-top { display: block; width: 260px; max-width: 80%; height: auto; margin: 0 auto -20px; }
