@@ -14,24 +14,25 @@
 
 <aside class="sidebar">
   <div class="sidebar-brand">
-  <img src="../img/slotcut-logoPA.png" alt="SlotCut" class="brand-logo">
-  <div class="brand-sub">Panel Administrativo</div>
+    <img src="../img/slotcut-logoPA.png" alt="SlotCut" class="brand-logo">
+    <div class="brand-sub">Panel Administrativo</div>
   </div>
 
   <nav class="nav-group">
     <div class="nav-group-label">General</div>
-        <a class="nav-item" href="dashboard.html">Dashboard</a>
+    <a class="nav-item" href="dashboard.html">Dashboard</a>
     <a class="nav-item" href="citas.html">Citas</a>
     <a class="nav-item" href="clientes.html">Clientes</a>
-    <a class="nav-item" href="fidelidad.html">★ Fidelidad</a>
     <a class="nav-item" href="mi-perfil.html">Mi perfil</a>
   </nav>
   <nav class="nav-group">
     <div class="nav-group-label">Configuración</div>
-        <a class="nav-item active" href="barberos.html">Barberos</a>
+    <a class="nav-item active" href="barberos.html">Barberos</a>
     <a class="nav-item" href="servicios.html">Servicios</a>
     <a class="nav-item" href="horarios.html">Horarios</a>
     <a class="nav-item" href="usuarios.html">Usuarios</a>
+    <a class="nav-item" href="fidelidad.html">★ Fidelidad</a>
+    <a class="nav-item" href="promociones.html">Promociones</a>
   </nav>
   <div class="sidebar-footer">
     <a href="../agendar.html" class="client-link">Ver App de Clientes</a>
@@ -55,12 +56,13 @@
       <button class="btn btn-gold">Agregar barbero</button>
     </div>
     <div class="card"><div class="card-title">Barberos registrados</div>
+      <p class="nota">Un barbero inactivo no aparece para agendar, pero se conserva su historial. Puedes volver a activarlo cuando quieras.</p>
 <div class="table-wrap"><table>
 <thead><tr><th>Nombre</th><th>WhatsApp</th><th>Especialidad</th><th>Estado</th><th>Acciones</th></tr></thead>
 <tbody>
-<tr><td><b class="barbero-nombre">Juan Rodríguez</b></td><td>573001234567</td><td>Cortes modernos y fade</td><td><span class="badge badge-activo">activo</span></td><td><div class="actions"><button class="btn btn-danger btn-sm">Eliminar</button></div></td></tr>
-<tr><td><b class="barbero-nombre">Carlos Martínez</b></td><td>573009876543</td><td>Afeitado clásico y barba</td><td><span class="badge badge-activo">activo</span></td><td><div class="actions"><button class="btn btn-danger btn-sm">Eliminar</button></div></td></tr>
-<tr><td><b class="barbero-nombre">Miguel Torres</b></td><td>573005555555</td><td>Estilos urbanos y diseños</td><td><span class="badge badge-activo">activo</span></td><td><div class="actions"><button class="btn btn-danger btn-sm">Eliminar</button></div></td></tr>
+<tr><td><b class="barbero-nombre">Juan Rodríguez</b></td><td>573001234567</td><td>Cortes modernos y fade</td><td><span class="badge badge-activo">activo</span></td><td><div class="actions"><button class="btn btn-outline btn-sm">Inactivar</button></div></td></tr>
+<tr><td><b class="barbero-nombre">Carlos Martínez</b></td><td>573009876543</td><td>Afeitado clásico y barba</td><td><span class="badge badge-activo">activo</span></td><td><div class="actions"><button class="btn btn-outline btn-sm">Inactivar</button></div></td></tr>
+<tr><td><b class="barbero-nombre">Miguel Torres</b></td><td>573005555555</td><td>Estilos urbanos y diseños</td><td><span class="badge badge-activo">activo</span></td><td><div class="actions"><button class="btn btn-outline btn-sm">Inactivar</button></div></td></tr>
 </tbody></table></div>
     </div>
   </div>

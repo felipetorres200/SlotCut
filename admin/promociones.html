@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Promociones — Admin Barbería</title>
+  <link rel="stylesheet" href="../css/admin/base-admin.css">
+  <link rel="stylesheet" href="../css/admin/promociones.css">
+</head>
+<body>
+
+<input type="checkbox" id="menu-toggle" class="menu-check">
+<label for="menu-toggle" class="sidebar-overlay"></label>
+
+<aside class="sidebar">
+  <div class="sidebar-brand">
+    <img src="../img/slotcut-logoPA.png" alt="SlotCut" class="brand-logo">
+    <div class="brand-sub">Panel Administrativo</div>
+  </div>
+
+  <nav class="nav-group">
+    <div class="nav-group-label">General</div>
+    <a class="nav-item" href="dashboard.html">Dashboard</a>
+    <a class="nav-item" href="citas.html">Citas</a>
+    <a class="nav-item" href="clientes.html">Clientes</a>
+    <a class="nav-item" href="mi-perfil.html">Mi perfil</a>
+  </nav>
+  <nav class="nav-group">
+    <div class="nav-group-label">Configuración</div>
+    <a class="nav-item" href="barberos.html">Barberos</a>
+    <a class="nav-item" href="servicios.html">Servicios</a>
+    <a class="nav-item" href="horarios.html">Horarios</a>
+    <a class="nav-item" href="usuarios.html">Usuarios</a>
+    <a class="nav-item" href="fidelidad.html">★ Fidelidad</a>
+    <a class="nav-item active" href="promociones.html">Promociones</a>
+  </nav>
+  <div class="sidebar-footer">
+    <a href="../agendar.html" class="client-link">Ver App de Clientes</a>
+    <a href="../index.html" class="client-link ghost">Cerrar sesión</a>
+  </div>
+</aside>
+
+<main class="main">
+  <div class="topbar">
+    <div class="topbar-left">
+      <label for="menu-toggle" class="hamburger" aria-label="Abrir menú"><span></span><span></span><span></span></label>
+      <div class="topbar-title">Promociones</div>
+    </div>
+    <div class="user-chip"><div class="user-avatar">A</div><div><div class="user-nombre">Administrador</div><div class="user-rol">Admin</div></div></div>
+  </div>
+
+  <div class="content">
+    <div class="card">
+      <div class="card-title">Nueva promoción</div>
+      <div class="form-row">
+        <div class="form-group"><label>Título *</label><input placeholder="10% en Corte + Afeitado"></div>
+        <div class="form-group"><label>Servicio</label><select><option>Todos los servicios</option><option>Corte Simple</option><option>Corte Premium</option><option>Afeitado Clásico</option><option>Corte + Afeitado</option><option>Arreglo de Barba</option></select></div>
+      </div>
+      <div class="form-row">
+        <div class="form-group"><label>Descuento (%)</label><input type="number" value="10" min="1" max="100"></div>
+        <div class="form-group"><label>Condición</label><input placeholder="Lunes a miércoles"></div>
+      </div>
+      <div class="form-row">
+        <div class="form-group"><label>Desde</label><input type="date" value="2026-12-01"></div>
+        <div class="form-group"><label>Hasta</label><input type="date" value="2026-12-31"></div>
+      </div>
+      <button class="btn btn-gold">Crear promoción</button>
+    </div>
+    <div class="card"><div class="card-title">Promociones</div>
+<div class="table-wrap"><table>
+<thead><tr><th>Promoción</th><th>Condición</th><th>Servicio</th><th>Descuento</th><th>Vigencia</th><th>Estado</th><th>Acciones</th></tr></thead>
+<tbody>
+<tr><td><b class="promo-nombre">10% en Corte + Afeitado</b></td><td>Lunes a miércoles</td><td>Corte + Afeitado</td><td><span class="promo-pct">10%</span></td><td>2026-11-01 → 2026-12-31</td><td><span class="badge badge-activo">activo</span></td><td><div class="actions"><button class="btn btn-outline btn-sm">Inactivar</button></div></td></tr>
+<tr><td><b class="promo-nombre">Cumpleaños: Corte Simple gratis</b></td><td>Presentando documento</td><td>Corte Simple</td><td><span class="promo-pct">100%</span></td><td>2026-11-01 → 2026-12-31</td><td><span class="badge badge-activo">activo</span></td><td><div class="actions"><button class="btn btn-outline btn-sm">Inactivar</button></div></td></tr>
+<tr><td><b class="promo-nombre">2x1 en Arreglo de Barba</b></td><td>Solo los martes</td><td>Arreglo de Barba</td><td><span class="promo-pct">50%</span></td><td>2026-10-01 → 2026-10-31</td><td><span class="badge badge-inactivo">inactivo</span></td><td><div class="actions"><button class="btn btn-outline btn-sm">Activar</button></div></td></tr>
+</tbody></table></div>
+    </div>
+  </div>
+</main>
+</body>
+</html>

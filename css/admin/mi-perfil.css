@@ -1,4 +1,3 @@
-/* Pantalla: Mi perfil (el barbero sube sus fotos y videos) */
 .perfil-top { display: flex; align-items: center; gap: 16px; margin-bottom: 22px; flex-wrap: wrap; }
 .perfil-top-avatar { width: 64px; height: 64px; border-radius: 50%; background: linear-gradient(135deg, var(--gold) 0%, var(--gold-d) 100%); color: var(--ink); font-family: 'Playfair Display', serif; font-weight: 700; font-size: 1.6rem; display: flex; align-items: center; justify-content: center; }
 .perfil-top-nombre { color: #fff; font-weight: 700; font-size: 1.05rem; }
@@ -18,7 +17,6 @@
 .media-item.m4 { background: linear-gradient(160deg, #26263a, #14141c); }
 .media-item .btn { position: absolute; top: 8px; right: 8px; }
 
-/* Foto de perfil */
 .foto-perfil-row { display: flex; align-items: center; gap: 20px; flex-wrap: wrap; margin-bottom: 20px; }
 .foto-perfil-prev { width: 96px; height: 96px; border-radius: 50%; background: linear-gradient(135deg, var(--gold) 0%, var(--gold-d) 100%); color: var(--ink); font-family: 'Playfair Display', serif; font-size: 2.4rem; font-weight: 700; display: flex; align-items: center; justify-content: center; flex-shrink: 0; overflow: hidden; }
 .foto-perfil-prev img { width: 100%; height: 100%; object-fit: cover; }

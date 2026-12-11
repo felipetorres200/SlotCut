@@ -1,4 +1,3 @@
-/* Pantalla: Perfil público del barbero (perfil-juan.html, perfil-carlos.html, perfil-miguel.html) */
 .perfil-head { display: flex; align-items: center; gap: 28px; background: var(--charcoal); border: 1px solid rgba(255,255,255,0.08); border-radius: 16px; padding: 30px; margin-bottom: 30px; position: relative; overflow: hidden; }
 .perfil-head::before { content: ''; position: absolute; inset: 0; background: radial-gradient(ellipse at 0% 0%, rgba(200,169,110,0.15) 0%, transparent 60%); pointer-events: none; }
 .perfil-avatar { width: 110px; height: 110px; border-radius: 50%; background: linear-gradient(135deg, var(--gold) 0%, #8a6a30 100%); display: flex; align-items: center; justify-content: center; font-family: 'Playfair Display', serif; font-size: 3rem; font-weight: 700; color: var(--ink); flex-shrink: 0; position: relative; }

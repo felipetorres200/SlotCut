@@ -14,24 +14,25 @@
 
 <aside class="sidebar">
   <div class="sidebar-brand">
-  <img src="../img/slotcut-logoPA.png" alt="SlotCut" class="brand-logo">
-  <div class="brand-sub">Panel Administrativo</div>
+    <img src="../img/slotcut-logoPA.png" alt="SlotCut" class="brand-logo">
+    <div class="brand-sub">Panel Administrativo</div>
   </div>
 
   <nav class="nav-group">
     <div class="nav-group-label">General</div>
-        <a class="nav-item" href="dashboard.html">Dashboard</a>
+    <a class="nav-item" href="dashboard.html">Dashboard</a>
     <a class="nav-item active" href="citas.html">Citas</a>
     <a class="nav-item" href="clientes.html">Clientes</a>
-    <a class="nav-item" href="fidelidad.html">★ Fidelidad</a>
     <a class="nav-item" href="mi-perfil.html">Mi perfil</a>
   </nav>
   <nav class="nav-group">
     <div class="nav-group-label">Configuración</div>
-        <a class="nav-item" href="barberos.html">Barberos</a>
+    <a class="nav-item" href="barberos.html">Barberos</a>
     <a class="nav-item" href="servicios.html">Servicios</a>
     <a class="nav-item" href="horarios.html">Horarios</a>
     <a class="nav-item" href="usuarios.html">Usuarios</a>
+    <a class="nav-item" href="fidelidad.html">★ Fidelidad</a>
+    <a class="nav-item" href="promociones.html">Promociones</a>
   </nav>
   <div class="sidebar-footer">
     <a href="../agendar.html" class="client-link">Ver App de Clientes</a>
@@ -49,7 +50,7 @@
   </div>
 
   <div class="content">
-    <div class="card"><div class="card-title">Todas las citas</div>
+    <div class="card" id="citas-lista"><div class="card-title">Todas las citas</div>
       <div class="filter-bar">
         <input type="date" value="2026-11-23">
         <select><option>Todos los estados</option><option>Confirmada</option><option>Completada</option><option>Cancelada</option></select>
@@ -58,12 +59,56 @@
 <div class="table-wrap"><table>
 <thead><tr><th>ID</th><th>Fecha</th><th>Hora</th><th>Cliente</th><th>WhatsApp</th><th>Barbero</th><th>Servicio</th><th>Estado</th><th>Acciones</th></tr></thead>
 <tbody>
-<tr><td><span class="id-cita">#1</span></td><td>2026-11-23</td><td><b style="color:#fff">10:00</b></td><td>Carlos López</td><td><a class="link-wa" href="#">573001234567</a></td><td>Juan Rodríguez</td><td>Corte Premium</td><td><span class="badge badge-confirmada">confirmada</span></td><td><div class="actions"><button class="btn btn-success btn-sm">✓</button><button class="btn btn-danger btn-sm">✕</button></div></td></tr>
-<tr><td><span class="id-cita">#2</span></td><td>2026-11-23</td><td><b style="color:#fff">11:00</b></td><td>Andrés Gómez</td><td><a class="link-wa" href="#">573002223344</a></td><td>Carlos Martínez</td><td>Afeitado Clásico</td><td><span class="badge badge-confirmada">confirmada</span></td><td><div class="actions"><button class="btn btn-success btn-sm">✓</button><button class="btn btn-danger btn-sm">✕</button></div></td></tr>
+<tr><td><span class="id-cita">#1</span></td><td>2026-11-23</td><td><b style="color:#fff">10:00</b></td><td>Carlos López</td><td><a class="link-wa" href="#">573001234567</a></td><td>Juan Rodríguez</td><td>Corte Premium</td><td><span class="badge badge-confirmada">confirmada</span></td><td><div class="actions"><button class="btn btn-success btn-sm">✓</button><a class="btn btn-outline btn-sm" href="#reagendar-1">Reagendar</a><button class="btn btn-danger btn-sm">✕</button></div></td></tr>
+<tr><td><span class="id-cita">#2</span></td><td>2026-11-23</td><td><b style="color:#fff">11:00</b></td><td>Andrés Gómez</td><td><a class="link-wa" href="#">573002223344</a></td><td>Carlos Martínez</td><td>Afeitado Clásico</td><td><span class="badge badge-confirmada">confirmada</span></td><td><div class="actions"><button class="btn btn-success btn-sm">✓</button><a class="btn btn-outline btn-sm" href="#reagendar-2">Reagendar</a><button class="btn btn-danger btn-sm">✕</button></div></td></tr>
 <tr><td><span class="id-cita">#3</span></td><td>2026-11-23</td><td><b style="color:#fff">14:30</b></td><td>Luis Pérez</td><td><a class="link-wa" href="#">573004445566</a></td><td>Miguel Torres</td><td>Corte + Afeitado</td><td><span class="badge badge-completada">completada</span></td><td><div class="actions"><button class="btn btn-danger btn-sm">✕</button></div></td></tr>
 <tr><td><span class="id-cita">#4</span></td><td>2026-11-23</td><td><b style="color:#fff">16:00</b></td><td>Sergio Ruiz</td><td><a class="link-wa" href="#">573007778899</a></td><td>Juan Rodríguez</td><td>Arreglo de Barba</td><td><span class="badge badge-cancelada">cancelada</span></td><td><div class="actions"></div></td></tr>
 </tbody></table></div>
     </div>
+<div class="modal" id="reagendar-1">
+  <a class="modal-backdrop" href="#citas-lista" aria-label="Cerrar"></a>
+  <div class="modal-card">
+    <a class="modal-x" href="#citas-lista">✕</a>
+    <div class="card-title">Reagendar cita #1</div>
+    <div class="resumen-cita">
+      <div><span>Cliente</span><b>Carlos López</b></div>
+      <div><span>Barbero</span><b>Juan Rodríguez</b></div>
+      <div><span>Servicio</span><b>Corte Premium</b></div>
+      <div><span>Cita actual</span><b>2026-11-23 · 10:00</b></div>
+    </div>
+    <div class="form-row">
+      <div class="form-group"><label>Nueva fecha</label><input type="date" value="2026-11-24"></div>
+      <div class="form-group"><label>Nueva hora</label><select><option>08:00</option><option>08:30</option><option>09:00</option><option>09:30</option><option>10:00</option><option>10:30</option><option>11:00</option><option>11:30</option><option>12:00</option><option>14:00</option><option>14:30</option><option>15:00</option><option>15:30</option><option>16:00</option><option>16:30</option><option>17:00</option><option>17:30</option></select></div>
+    </div>
+    <div class="form-group"><label>Motivo (se le avisa al cliente)</label><textarea placeholder="Ej: Tengo un imprevisto, te propongo este nuevo horario."></textarea></div>
+    <div class="modal-actions">
+      <a class="btn btn-gold" href="#citas-lista">Guardar nuevo horario</a>
+      <a class="btn btn-outline" href="#citas-lista">Cancelar</a>
+    </div>
+  </div>
+</div>
+<div class="modal" id="reagendar-2">
+  <a class="modal-backdrop" href="#citas-lista" aria-label="Cerrar"></a>
+  <div class="modal-card">
+    <a class="modal-x" href="#citas-lista">✕</a>
+    <div class="card-title">Reagendar cita #2</div>
+    <div class="resumen-cita">
+      <div><span>Cliente</span><b>Andrés Gómez</b></div>
+      <div><span>Barbero</span><b>Carlos Martínez</b></div>
+      <div><span>Servicio</span><b>Afeitado Clásico</b></div>
+      <div><span>Cita actual</span><b>2026-11-23 · 11:00</b></div>
+    </div>
+    <div class="form-row">
+      <div class="form-group"><label>Nueva fecha</label><input type="date" value="2026-11-24"></div>
+      <div class="form-group"><label>Nueva hora</label><select><option>08:00</option><option>08:30</option><option>09:00</option><option>09:30</option><option>10:00</option><option>10:30</option><option>11:00</option><option>11:30</option><option>12:00</option><option>14:00</option><option>14:30</option><option>15:00</option><option>15:30</option><option>16:00</option><option>16:30</option><option>17:00</option><option>17:30</option></select></div>
+    </div>
+    <div class="form-group"><label>Motivo (se le avisa al cliente)</label><textarea placeholder="Ej: Tengo un imprevisto, te propongo este nuevo horario."></textarea></div>
+    <div class="modal-actions">
+      <a class="btn btn-gold" href="#citas-lista">Guardar nuevo horario</a>
+      <a class="btn btn-outline" href="#citas-lista">Cancelar</a>
+    </div>
+  </div>
+</div>
   </div>
 </main>
 </body>

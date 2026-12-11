@@ -1,4 +1,3 @@
-/* Pantalla: login.html */
 @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Inter:wght@400;500;600;700&display=swap');
 :root { --ink:#0e0e14; --panel:#16161f; --card:#1e1e2a; --card2:#252535; --gold:#c8a96e; --gold-d:#8a6a30; --border:rgba(255,255,255,0.08); }
 * { margin:0; padding:0; box-sizing:border-box; }
@@ -20,16 +19,7 @@ input:focus { outline:none; border-color:var(--gold); }
 .back-link { display:block; text-align:center; margin-top:18px; color:rgba(255,255,255,0.35); font-size:0.8rem; text-decoration:none; }
 .back-link:hover { color:var(--gold); }
 
-/* Selección de rol (sin JS): cliente / barbero / admin */
-.rol-radio { display: none; }
-.roles { display: flex; gap: 6px; margin-bottom: 20px; }
-.roles label { flex: 1; text-align: center; margin: 0; padding: 9px 4px; border: 1px solid var(--border); border-radius: 8px; color: rgba(255,255,255,0.5); font-size: 0.82rem; font-weight: 600; cursor: pointer; }
-#rol-cliente:checked ~ .roles label[for="rol-cliente"],
-#rol-barbero:checked ~ .roles label[for="rol-barbero"],
-#rol-admin:checked ~ .roles label[for="rol-admin"] { background: rgba(200,169,110,0.15); border-color: var(--gold); color: var(--gold); }
-.btn-barbero, .btn-admin { display: none; }
-#rol-barbero:checked ~ .btn-cliente, #rol-admin:checked ~ .btn-cliente { display: none; }
-#rol-barbero:checked ~ .btn-barbero, #rol-admin:checked ~ .btn-admin { display: block; }
-
 .page-wrap { display: flex; flex-direction: column; align-items: center; width: 100%; }
 .logo-top { display: block; width: 260px; max-width: 80%; height: auto; margin: 0 auto -20px; }
+.link-equipo { display: block; text-align: center; margin-top: 14px; color: rgba(255,255,255,0.4); font-size: 0.8rem; text-decoration: none; }
+.link-equipo:hover { color: var(--gold); }
